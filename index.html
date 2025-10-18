@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lost & Found Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Lost & Found Portal</h1>
+  </header>
+<nav>
+  <div class="logo-section">
+    <img src="https://www.shutterstock.com/image-vector/lost-found-icon-black-sign-260nw-1650454621.jpg" alt="Lost & Found Logo" class="logo">
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="lost.html">Lost</a>
+    <a href="found.html">Found</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">👤
+login</a>
+    <!-- User Section -->
+    <!-- <div class="user-section">
+      <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="User Icon" class="user-icon">
+      <span id="userEmail"></span>
+      <button id="logoutBtn">Logout</button>
+    </div> -->
+  </div>
+</nav>
+
+
+  <!-- Main Container -->
+  <div class="container">
+    <!-- Form Section -->
+    <div class="form-section">
+      <h2>Report Lost / Found Item</h2>
+      <form id="reportForm">
+        <div class="form-group">
+          <label for="type">Item Status</label>
+          <select id="type" name="type" required>
+            <option value="">Select Type</option>
+            <option value="Lost">Lost</option>
+            <option value="Found">Found</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="item">Item Name</label>
+          <input type="text" id="item" name="item" placeholder="e.g. Wallet, Phone" required>
+        </div>
+
+        <div class="form-group">
+          <label for="desc">Description</label>
+          <textarea id="desc" name="desc" rows="3" placeholder="Brief description..." required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="contact">Your Contact</label>
+          <input type="text" id="contact" name="contact" placeholder="Email or Phone" required>
+        </div>
+
+        <div class="form-group">
+          <label for="photo">Upload Item Photo</label>
+          <input type="file" id="photo" name="photo" accept="image/*">
+        </div>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <!-- Output Section -->
+    <div class="output-section">
+      <h2>Reported Items</h2>
+      <div id="outputContainer"></div>
+    </div>
+
+    <!-- Success Stories Section -->
+    <div class="success-stories">
+      <h2>Success Stories</h2>
+      <p class="intro">We are proud to have reunited <strong>125+ items</strong> with their rightful owners. Here are a few of our recent success stories:</p>
+      <div class="stories-container" id="storiesContainer">
+        <!-- Success stories will be dynamically added via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">
+        <img src="https://cdn-icons-png.flaticon.com/512/854/854878.png" alt="Lost & Found Logo">
+        <h2>Lost & Found Portal</h2>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="lost.html">Lost</a></li>
+          <li><a href="found.html">Found</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <p>Email: supportlost&found@kccemsr.in</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Address: KC COLLEGE OF ENGINEERING KOPRI, MAHARASHTRA, India</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Lost & Found Portal | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
